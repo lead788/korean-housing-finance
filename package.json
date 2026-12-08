@@ -1,6 +1,6 @@
 {
   "name": "korean-housing-finance",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "주택담보대출, 주택연금 보증잔액, 보증료 미환급금, 대출 진행 단계를 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean mortgage, housing pension balance and loan stage records.",
   "keywords": [
     "korean",
