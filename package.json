@@ -1,0 +1,53 @@
+{
+  "name": "korean-housing-finance",
+  "version": "1.0.0",
+  "description": "주택담보대출, 주택연금 보증잔액, 보증료 미환급금, 대출 진행 단계를 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean mortgage, housing pension balance and loan stage records.",
+  "keywords": [
+    "korean",
+    "korea",
+    "housing-finance",
+    "mortgage-loan",
+    "housing-pension",
+    "주택담보대출",
+    "주택연금",
+    "보증료미환급",
+    "모기지론",
+    "대출진행단계",
+    "주택금융",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/data_housing_bundle?utm_source=npm&utm_medium=lib&utm_campaign=korean-housing-finance",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-housing-finance.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-housing-finance/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
